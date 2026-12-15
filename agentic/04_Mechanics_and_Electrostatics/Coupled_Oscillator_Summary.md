@@ -20,6 +20,13 @@ Units: $k = m = 1$, so frequencies are in units of $\sqrt{k/m}$. Portfolio write
 | 4 Simulation | Corner kick → FFT peaks match the modes; in the 9-mass grid only the kicked row/column moves (the leak scales nonlinearly). |
 | 5 Symmetry | x-push vs y-push: exact mirror images for square grids, different for 2×1 (control). |
 | 6 Tension | `stretch > 0` couples the rows: 3 six-fold levels → 9 two-fold levels (9 masses). GIF + spectrum vs. stretch. |
+| 7 Zeeman | `charged_springs` (Coulomb + magnetic force), `charged_grid` (finds the new rest positions), `magnetic_modes()`, `predicted_zeeman()`. Checks: energy, mirror test fails for $B$ and passes when $B$ is flipped, analytic splitting, FFT peaks, Larmor rotation. 9 masses: 9 → 12 (field) → 18 (field + Coulomb) distinct frequencies. |
+| 8 Salt | 9 alternating charges under uniform light. A pulse gives the absorption spectrum, which matches the predicted shares. |
+| 9 Results | Summary of all findings. |
+
+Section 7–8 conventions: $|q| = 1$, so $\omega_c = B$; $B > 0$ is out of the page; $g$ is the Coulomb strength; walls are neutral;
+stretch = 0.3. In figures, orange **+** is positive and blue **−** is negative. `animate()` saves all charged-system GIFs.
+The full notebook takes about 8 minutes to run.
 
 ## Earlier work (in git history, before Dec 2026)
 
